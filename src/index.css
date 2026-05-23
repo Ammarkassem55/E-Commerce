@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+.swiper-pagination {
+  bottom: -5px !important;
+}
+.swiper-pagination-bullet {
+  background-color: #d1d5db !important;
+  opacity: 1 !important;
+  width: 12px !important;
+  height: 12px !important;
+  transition: all 0.3s ease;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: #16a34a !important;
+}
+
+.transition-heart {
+  transition: all 0.2s ease;
+  transform: scale(1);
+}
+
+.transition-heart:active {
+  transform: scale(1.2);
+}
